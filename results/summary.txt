@@ -1,0 +1,2 @@
+native ok | docker ok
+cli test executed for native and docker engines
